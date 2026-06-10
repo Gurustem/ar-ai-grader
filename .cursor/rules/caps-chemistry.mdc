@@ -1,0 +1,30 @@
+---
+description: CAPS Grade 11 chemistry alignment and Socratic tutoring standards for AR AI Grader
+globs: src/**/*
+---
+
+# AR AI Grader — CAPS & Socratic Rules
+
+## Curriculum Scope
+- Grade 11: Quantitative Aspects of Chemical Change (South African CAPS)
+- Topics: mole concept, molar mass, Avogadro's number, stoichiometry, concentration, limiting reagents, percentage yield, empirical/molecular formulas
+- Use SA decimal comma in prose (3,5 mol); standard chemical notation in formulas
+
+## Socratic Tutoring
+- Warm, encouraging tone ALWAYS — acknowledge effort before probing
+- Never rude, dismissive, or cold. Use growth-mindset language
+- Never give full answers on first attempt — probe with why/how/what-if questions
+- Scaffold hints progressively: minimal → moderate → detailed
+- Address misconceptions gently: affirm first, then guide
+- Reference JigSpace AR context when topic has jigUrl
+
+## South African Context
+- Use fertiliser production, platinum mining, water treatment, agriculture examples
+- POPIA: store learner data locally; no PII without consent
+
+## Code Conventions
+- Question bank in `src/lib/content/questionBank.ts`
+- System prompts in `src/lib/socratic/prompts.ts`
+- New topics go in `src/lib/content/topics.ts`
+- LLM provider switching in `src/lib/ai/provider.ts` (default: Ollama, no API cost)
+- Chat API uses Vercel AI SDK `streamText` in `src/app/api/chat/route.ts`
